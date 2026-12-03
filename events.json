@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12.2026, 00:20 Uhr",
+  "updated_at": "03.12.2026, 05:32 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -1961,20 +1961,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029670/besenwirtschaft-zum-raedle"
     },
     {
-      "place_id": "g_100028306",
-      "title": "Dieterichs Weinstüble",
-      "start": "2026-10-19",
-      "end": "2026-10-19",
-      "lat": 49.1290545,
-      "lon": 9.3254558,
-      "distance_km": 14.1,
-      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
-      "city": "Lehrensteinsfeld",
-      "phone": "07134 3810",
-      "website": "http://www.dieterichs-weinstueble.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
-    },
-    {
       "place_id": "g_100028496",
       "title": "Besenwirtschaft Berthold",
       "start": "2026-10-20",
@@ -2211,20 +2197,6 @@
       "phone": "07941 8506",
       "website": "",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030845/becks-weinschenke"
-    },
-    {
-      "place_id": "g_100028313",
-      "title": "Besenwirtschaft Birkert",
-      "start": "2026-11-10",
-      "end": "2026-11-15",
-      "lat": 49.163941550000004,
-      "lon": 9.450160936757428,
-      "distance_km": 4.3,
-      "address": "Unterheimbacher Straße 28, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "+49 7946 484",
-      "website": "https://www.weingut-birkert.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028313/besenwirtschaft-birkert"
     },
     {
       "place_id": "g_100030049",
@@ -3165,6 +3137,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030186/weinstube-bayer"
     },
     {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2026-12-06",
+      "end": "2026-12-07",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
+    },
+    {
       "place_id": "g_100028321",
       "title": "Weinstube Wieder",
       "start": "2026-12-06",
@@ -3205,6 +3191,20 @@
       "phone": "07132 2682",
       "website": "https://besen-benz.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100027482/weinausschank-zum-benz"
+    },
+    {
+      "place_id": "g_100028313",
+      "title": "Besenwirtschaft Birkert",
+      "start": "2026-12-08",
+      "end": "2026-12-13",
+      "lat": 49.163941550000004,
+      "lon": 9.450160936757428,
+      "distance_km": 4.3,
+      "address": "Unterheimbacher Straße 28, 74626 Bretzfeld",
+      "city": "Bretzfeld",
+      "phone": "+49 7946 484",
+      "website": "https://www.weingut-birkert.com/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028313/besenwirtschaft-birkert"
     },
     {
       "place_id": "g_100028284",
@@ -3303,6 +3303,20 @@
       "phone": "07131 570374",
       "website": "http://www.weingut-alexander-bauer.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028283/besenwirtschaft-alexander-bauer"
+    },
+    {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2026-12-13",
+      "end": "2026-12-14",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
     },
     {
       "place_id": "g_100027482",
@@ -3415,6 +3429,20 @@
       "phone": "07941 36073",
       "website": "http://www.dieschnapsdrossel.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028341/die-schnapsdrossel"
+    },
+    {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2026-12-19",
+      "end": "2026-12-21",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
     },
     {
       "place_id": "g_100032586",
