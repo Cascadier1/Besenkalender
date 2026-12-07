@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026, 14:58 Uhr",
+  "updated_at": "07.12.2026, 16:49 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -1975,20 +1975,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028496/weingut-berthold"
     },
     {
-      "place_id": "g_100028498",
-      "title": "Fröscher’s Kelterstüble",
-      "start": "2026-10-22",
-      "end": "2026-10-25",
-      "lat": 49.2875988,
-      "lon": 9.560800459544284,
-      "distance_km": 13.0,
-      "address": "Öhringer Straße 32, 74670 Forchtenberg",
-      "city": "Forchtenberg",
-      "phone": "07947 9433601",
-      "website": "https://rebenhof-ff.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028498/frschers-kelterstble"
-    },
-    {
       "place_id": "g_100028875",
       "title": "Leissium",
       "start": "2026-10-22",
@@ -2143,20 +2129,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029436/besen-im-weingut-hanke"
     },
     {
-      "place_id": "g_100028291",
-      "title": "Weinbau Pavillon",
-      "start": "2026-11-06",
-      "end": "2026-12-22",
-      "lat": 49.28400945,
-      "lon": 9.161317548877935,
-      "distance_km": 27.7,
-      "address": "Oststraße 5, 74831 Gundelsheim",
-      "city": "Gundelsheim",
-      "phone": "06269  8015",
-      "website": "https://weingut-burg-hornberg.de/weinbau-pavillon/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028291/weinbau-pavillon"
-    },
-    {
       "place_id": "g_100029429",
       "title": "Besenwirtschaft \"Im Gewölbekeller\" (Kern-Schaufler)",
       "start": "2026-11-06",
@@ -2241,20 +2213,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028297/uffm-scheuraboda"
     },
     {
-      "place_id": "g_100028498",
-      "title": "Fröscher’s Kelterstüble",
-      "start": "2026-11-12",
-      "end": "2026-11-15",
-      "lat": 49.2875988,
-      "lon": 9.560800459544284,
-      "distance_km": 13.0,
-      "address": "Öhringer Straße 32, 74670 Forchtenberg",
-      "city": "Forchtenberg",
-      "phone": "07947 9433601",
-      "website": "https://rebenhof-ff.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028498/frschers-kelterstble"
-    },
-    {
       "place_id": "g_100028265",
       "title": "Weinstube Friedauer",
       "start": "2026-11-12",
@@ -2281,20 +2239,6 @@
       "phone": "07131 481163",
       "website": "http://www.besen-schnepf.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028317/weinausschank-andreas-schnepf"
-    },
-    {
-      "place_id": "g_100028281",
-      "title": "Böckinger Besen - Weinausschank Petra Störzbach-Nothwang",
-      "start": "2026-11-13",
-      "end": "2026-11-19",
-      "lat": 49.131561,
-      "lon": 9.1877606,
-      "distance_km": 23.6,
-      "address": "Heuchelbergstraße 22, 74080 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 33992",
-      "website": "https://böckinger-besen.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028281/bckinger-besen"
     },
     {
       "place_id": "g_100029450",
@@ -2379,20 +2323,6 @@
       "phone": "07131 86904",
       "website": "https://www.able-wein.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028322/besenwirtschaft-able"
-    },
-    {
-      "place_id": "g_100028339",
-      "title": "Weinstube Politschek",
-      "start": "2026-11-18",
-      "end": "2026-11-22",
-      "lat": 49.233832050000004,
-      "lon": 9.191964978750974,
-      "distance_km": 23.7,
-      "address": "Wilhelmstraße 6, 74177 Bad Friedrichshall",
-      "city": "Bad Friedrichshall",
-      "phone": "07136 5652",
-      "website": "http://www.weingutpolitschek.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028339/weinstube-politschek"
     },
     {
       "place_id": "g_100028342",
@@ -3249,6 +3179,34 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028311/zum-hoelzernen-besen"
     },
     {
+      "place_id": "g_100028498",
+      "title": "Fröscher’s Kelterstüble",
+      "start": "2026-12-10",
+      "end": "2026-12-13",
+      "lat": 49.2875988,
+      "lon": 9.560800459544284,
+      "distance_km": 13.0,
+      "address": "Öhringer Straße 32, 74670 Forchtenberg",
+      "city": "Forchtenberg",
+      "phone": "07947 9433601",
+      "website": "https://rebenhof-ff.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028498/frschers-kelterstble"
+    },
+    {
+      "place_id": "g_100028281",
+      "title": "Böckinger Besen - Weinausschank Petra Störzbach-Nothwang",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "lat": 49.131561,
+      "lon": 9.1877606,
+      "distance_km": 23.6,
+      "address": "Heuchelbergstraße 22, 74080 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 33992",
+      "website": "https://böckinger-besen.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028281/bckinger-besen"
+    },
+    {
       "place_id": "g_100029442",
       "title": "Weinstube zum Kachelofen",
       "start": "2026-12-11",
@@ -3345,6 +3303,20 @@
       "phone": "07131 570374",
       "website": "http://www.weingut-alexander-bauer.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028283/besenwirtschaft-alexander-bauer"
+    },
+    {
+      "place_id": "g_100028339",
+      "title": "Weinstube Politschek",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "lat": 49.233832050000004,
+      "lon": 9.191964978750974,
+      "distance_km": 23.7,
+      "address": "Wilhelmstraße 6, 74177 Bad Friedrichshall",
+      "city": "Bad Friedrichshall",
+      "phone": "07136 5652",
+      "website": "http://www.weingutpolitschek.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028339/weinstube-politschek"
     },
     {
       "place_id": "g_100028173",
@@ -3667,6 +3639,20 @@
       "phone": "07136 5652",
       "website": "http://www.weingutpolitschek.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028339/weinstube-politschek"
+    },
+    {
+      "place_id": "g_100028498",
+      "title": "Fröscher’s Kelterstüble",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "lat": 49.2875988,
+      "lon": 9.560800459544284,
+      "distance_km": 13.0,
+      "address": "Öhringer Straße 32, 74670 Forchtenberg",
+      "city": "Forchtenberg",
+      "phone": "07947 9433601",
+      "website": "https://rebenhof-ff.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028498/frschers-kelterstble"
     },
     {
       "place_id": "g_100028500",
