@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026, 17:15 Uhr",
+  "updated_at": "09.12.2026, 19:43 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -2843,20 +2843,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028540/weinstube-gtz"
     },
     {
-      "place_id": "g_100028286",
-      "title": "Weinausschank Kühner",
-      "start": "2026-12-03",
-      "end": "2026-12-06",
-      "lat": 49.12000265,
-      "lon": 9.197351698796776,
-      "distance_km": 23.3,
-      "address": "Raidweg 12, 74081 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 255261",
-      "website": "https://www.weinbau-kuehner.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028286/weinausschank-khner"
-    },
-    {
       "place_id": "g_100028269",
       "title": "Zum Lobmüller",
       "start": "2026-12-03",
@@ -2995,20 +2981,6 @@
       "phone": "07133 6921",
       "website": "https://www.weinstube-bayer.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030186/weinstube-bayer"
-    },
-    {
-      "place_id": "g_100028306",
-      "title": "Dieterichs Weinstüble",
-      "start": "2026-12-06",
-      "end": "2026-12-07",
-      "lat": 49.1290545,
-      "lon": 9.3254558,
-      "distance_km": 14.1,
-      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
-      "city": "Lehrensteinsfeld",
-      "phone": "07134 3810",
-      "website": "http://www.dieterichs-weinstueble.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
     },
     {
       "place_id": "g_100028327",
@@ -3289,6 +3261,20 @@
       "phone": "07136 5652",
       "website": "http://www.weingutpolitschek.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028339/weinstube-politschek"
+    },
+    {
+      "place_id": "g_100028286",
+      "title": "Weinausschank Kühner",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "lat": 49.12000265,
+      "lon": 9.197351698796776,
+      "distance_km": 23.3,
+      "address": "Raidweg 12, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 255261",
+      "website": "https://www.weinbau-kuehner.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028286/weinausschank-khner"
     },
     {
       "place_id": "g_100028173",
