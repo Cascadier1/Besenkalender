@@ -1,5 +1,5 @@
 {
-  "updated_at": "09.12.2026, 19:43 Uhr",
+  "updated_at": "10.12.2026, 21:21 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -2577,20 +2577,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028341/die-schnapsdrossel"
     },
     {
-      "place_id": "g_100028369",
-      "title": "Baldele’s Weinstube",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "lat": 49.175358200000005,
-      "lon": 9.558184632096754,
-      "distance_km": 3.8,
-      "address": "Obersteinbacher Straße 23, 74613 Öhringen",
-      "city": "Öhringen",
-      "phone": "07941 958350",
-      "website": "http://www.baldeles-weinstube.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028369/baldeles-weinstube"
-    },
-    {
       "place_id": "g_100028320",
       "title": "Kupferzeller Besen - Weingut Braun",
       "start": "2026-11-27",
@@ -3149,6 +3135,20 @@
       "phone": "07062 22159",
       "website": "https://www.weinbau-steinbacher.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029442/weinstube-zum-kachelofen"
+    },
+    {
+      "place_id": "g_100028369",
+      "title": "Baldele’s Weinstube",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "lat": 49.175358200000005,
+      "lon": 9.558184632096754,
+      "distance_km": 3.8,
+      "address": "Obersteinbacher Straße 23, 74613 Öhringen",
+      "city": "Öhringen",
+      "phone": "07941 958350",
+      "website": "http://www.baldeles-weinstube.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028369/baldeles-weinstube"
     },
     {
       "place_id": "g_100028283",
