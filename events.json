@@ -1,5 +1,5 @@
 {
-  "updated_at": "13.12.2026, 20:55 Uhr",
+  "updated_at": "14.12.2026, 22:32 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -665,18 +665,6 @@
       "phone": "07132 18299",
       "website": "http://www.weingut-benz-wilfensee.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028326/weinausschank-benz-am-wilfensee"
-    },
-    {
-      "id": "g_100029494",
-      "name": "Weinstube Stutz",
-      "lat": 49.1253571,
-      "lon": 9.238243842315683,
-      "distance_km": 20.3,
-      "address": "In den Stahlbühlwiesen 30, 74074 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 767600",
-      "website": "https://www.weingut-stutz.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029494/weinstube-stutz"
     },
     {
       "id": "g_100028265",
@@ -2115,20 +2103,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029429/weingut-kern-schaufler"
     },
     {
-      "place_id": "g_100029493",
-      "title": "Weingut Weibler",
-      "start": "2026-11-07",
-      "end": "2026-11-08",
-      "lat": 49.1928359,
-      "lon": 9.3922309,
-      "distance_km": 8.4,
-      "address": "Wengertstraße 8, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2287",
-      "website": "https://www.weibler.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029493/weingut-weibler"
-    },
-    {
       "place_id": "g_100030845",
       "title": "Beck's Weinschenke",
       "start": "2026-11-08",
@@ -2395,20 +2369,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029670/besenwirtschaft-zum-raedle"
     },
     {
-      "place_id": "g_100028541",
-      "title": "Frieder's Weinstube",
-      "start": "2026-11-20",
-      "end": "2026-11-22",
-      "lat": 49.14538385,
-      "lon": 9.343422146154456,
-      "distance_km": 12.3,
-      "address": "Kümmelstraße 2, 74182 Obersulm",
-      "city": "Obersulm",
-      "phone": "07134 17469",
-      "website": "http://www.weingut-heinrich.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028541/frieders-weinstube"
-    },
-    {
       "place_id": "g_100028368",
       "title": "Besen im Weingut Wolf",
       "start": "2026-11-21",
@@ -2563,20 +2523,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028341/die-schnapsdrossel"
     },
     {
-      "place_id": "g_100028320",
-      "title": "Kupferzeller Besen - Weingut Braun",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "lat": 49.2283156,
-      "lon": 9.693291668314881,
-      "distance_km": 14.8,
-      "address": "Langenburgerstraße 11, 74635 Kupferzell",
-      "city": "Kupferzell",
-      "phone": "0178 2837916",
-      "website": "https://kupferzellerbesenbraun.jimdofree.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028320/kupferzeller-besen"
-    },
-    {
       "place_id": "g_100028324",
       "title": "Weinausschank Zum Weinreuter",
       "start": "2026-11-27",
@@ -2603,20 +2549,6 @@
       "phone": "07946 2139",
       "website": "https://www.weingut-borth.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028290",
-      "title": "Wengertstube Körner",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "lat": 49.159113250000004,
-      "lon": 9.350494511163658,
-      "distance_km": 11.4,
-      "address": "Hofäcker 3, 74189 Weinsberg",
-      "city": "Weinsberg",
-      "phone": "07134 3340",
-      "website": "http://www.koerner-wimmental.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028290/wengertstube-krner"
     },
     {
       "place_id": "g_100028363",
@@ -2687,20 +2619,6 @@
       "phone": "07062 63206",
       "website": "https://blockhaus-seeger.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028217/blockhaus-seeger"
-    },
-    {
-      "place_id": "g_100029494",
-      "title": "Weinstube Stutz",
-      "start": "2026-12-02",
-      "end": "2026-12-13",
-      "lat": 49.1253571,
-      "lon": 9.238243842315683,
-      "distance_km": 20.3,
-      "address": "In den Stahlbühlwiesen 30, 74074 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 767600",
-      "website": "https://www.weingut-stutz.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029494/weinstube-stutz"
     },
     {
       "place_id": "g_100028283",
@@ -2801,20 +2719,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028246/besenwirtschaft-rolf-heinrich"
     },
     {
-      "place_id": "g_100028540",
-      "title": "Weinstube Götz",
-      "start": "2026-12-03",
-      "end": "2026-12-06",
-      "lat": 49.101842950000005,
-      "lon": 9.221151848005709,
-      "distance_km": 22.3,
-      "address": "Erlachstraße 55, 74223 Flein",
-      "city": "Flein",
-      "phone": "07131 9732722",
-      "website": "http://www.goetz-flein.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028540/weinstube-gtz"
-    },
-    {
       "place_id": "g_100028269",
       "title": "Zum Lobmüller",
       "start": "2026-12-03",
@@ -2843,34 +2747,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029450/fischerstble-lorenz"
     },
     {
-      "place_id": "g_100028290",
-      "title": "Wengertstube Körner",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "lat": 49.159113250000004,
-      "lon": 9.350494511163658,
-      "distance_km": 11.4,
-      "address": "Hofäcker 3, 74189 Weinsberg",
-      "city": "Weinsberg",
-      "phone": "07134 3340",
-      "website": "http://www.koerner-wimmental.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028290/wengertstube-krner"
-    },
-    {
-      "place_id": "g_100028279",
-      "title": "Weinstube Stein",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "lat": 49.131024100000005,
-      "lon": 9.328372404386045,
-      "distance_km": 13.8,
-      "address": "Willsbacher Straße 9, 74251 Lehrensteinsfeld",
-      "city": "Lehrensteinsfeld",
-      "phone": "07134 10193",
-      "website": "http://www.weingut-stein.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028279/weinstube-stein"
-    },
-    {
       "place_id": "g_100028169",
       "title": "Besenwirtschaft Seyffer",
       "start": "2026-12-04",
@@ -2897,34 +2773,6 @@
       "phone": "07062 22159",
       "website": "https://www.weinbau-steinbacher.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029442/weinstube-zum-kachelofen"
-    },
-    {
-      "place_id": "g_100028280",
-      "title": "Weinstube Härle",
-      "start": "2026-12-04",
-      "end": "2026-12-09",
-      "lat": 49.070157699999996,
-      "lon": 9.291509851351417,
-      "distance_km": 19.6,
-      "address": "Heinrieter Straße 12, 74232 Abstatt",
-      "city": "Abstatt",
-      "phone": "07062 96548",
-      "website": "http://www.weingut-abstatt.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028280/weinstube-hrle"
-    },
-    {
-      "place_id": "g_100028497",
-      "title": "Besenwirtschaft Gall & Niklas",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "lat": 49.11305431842249,
-      "lon": 9.215919971466064,
-      "distance_km": 22.2,
-      "address": "Im Linsenbuckel 1, 74081 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 8978503",
-      "website": "https://gall-niklas.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028497/besenwirtschaft-gall-niklas"
     },
     {
       "place_id": "g_100030186",
@@ -3249,6 +3097,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028339/weinstube-politschek"
     },
     {
+      "place_id": "g_100028540",
+      "title": "Weinstube Götz",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "lat": 49.101842950000005,
+      "lon": 9.221151848005709,
+      "distance_km": 22.3,
+      "address": "Erlachstraße 55, 74223 Flein",
+      "city": "Flein",
+      "phone": "07131 9732722",
+      "website": "http://www.goetz-flein.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028540/weinstube-gtz"
+    },
+    {
       "place_id": "g_100028286",
       "title": "Weinausschank Kühner",
       "start": "2026-12-17",
@@ -3277,6 +3139,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028173/schluchters-weinstube"
     },
     {
+      "place_id": "g_100029493",
+      "title": "Weingut Weibler",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "lat": 49.1928359,
+      "lon": 9.3922309,
+      "distance_km": 8.4,
+      "address": "Wengertstraße 8, 74626 Bretzfeld",
+      "city": "Bretzfeld",
+      "phone": "07946 2287",
+      "website": "https://www.weibler.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029493/weingut-weibler"
+    },
+    {
       "place_id": "g_100028541",
       "title": "Frieder's Weinstube",
       "start": "2026-12-18",
@@ -3289,6 +3165,34 @@
       "phone": "07134 17469",
       "website": "http://www.weingut-heinrich.com/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028541/frieders-weinstube"
+    },
+    {
+      "place_id": "g_100028279",
+      "title": "Weinstube Stein",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "lat": 49.131024100000005,
+      "lon": 9.328372404386045,
+      "distance_km": 13.8,
+      "address": "Willsbacher Straße 9, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 10193",
+      "website": "http://www.weingut-stein.com/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028279/weinstube-stein"
+    },
+    {
+      "place_id": "g_100028320",
+      "title": "Kupferzeller Besen - Weingut Braun",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "lat": 49.2283156,
+      "lon": 9.693291668314881,
+      "distance_km": 14.8,
+      "address": "Langenburgerstraße 11, 74635 Kupferzell",
+      "city": "Kupferzell",
+      "phone": "0178 2837916",
+      "website": "https://kupferzellerbesenbraun.jimdofree.com/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028320/kupferzeller-besen"
     },
     {
       "place_id": "g_100030044",
@@ -3305,6 +3209,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030044/weinstube-volz"
     },
     {
+      "place_id": "g_100028497",
+      "title": "Besenwirtschaft Gall & Niklas",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "lat": 49.11305431842249,
+      "lon": 9.215919971466064,
+      "distance_km": 22.2,
+      "address": "Im Linsenbuckel 1, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 8978503",
+      "website": "https://gall-niklas.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028497/besenwirtschaft-gall-niklas"
+    },
+    {
       "place_id": "g_100028341",
       "title": "Die Schnapsdrossel",
       "start": "2026-12-19",
@@ -3319,6 +3237,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028341/die-schnapsdrossel"
     },
     {
+      "place_id": "g_100028290",
+      "title": "Wengertstube Körner",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "lat": 49.159113250000004,
+      "lon": 9.350494511163658,
+      "distance_km": 11.4,
+      "address": "Hofäcker 3, 74189 Weinsberg",
+      "city": "Weinsberg",
+      "phone": "07134 3340",
+      "website": "http://www.koerner-wimmental.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028290/wengertstube-krner"
+    },
+    {
       "place_id": "g_100028306",
       "title": "Dieterichs Weinstüble",
       "start": "2026-12-19",
@@ -3331,6 +3263,20 @@
       "phone": "07134 3810",
       "website": "http://www.dieterichs-weinstueble.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
+    },
+    {
+      "place_id": "g_100028280",
+      "title": "Weinstube Härle",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "lat": 49.070157699999996,
+      "lon": 9.291509851351417,
+      "distance_km": 19.6,
+      "address": "Heinrieter Straße 12, 74232 Abstatt",
+      "city": "Abstatt",
+      "phone": "07062 96548",
+      "website": "http://www.weingut-abstatt.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028280/weinstube-hrle"
     },
     {
       "place_id": "g_100032586",
