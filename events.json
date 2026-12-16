@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026, 22:32 Uhr",
+  "updated_at": "16.12.2026, 02:06 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -2369,20 +2369,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029670/besenwirtschaft-zum-raedle"
     },
     {
-      "place_id": "g_100028368",
-      "title": "Besen im Weingut Wolf",
-      "start": "2026-11-21",
-      "end": "2026-11-22",
-      "lat": 49.1845525,
-      "lon": 9.321388627249968,
-      "distance_km": 13.4,
-      "address": "Weinstraße 23, 74246 Eberstadt",
-      "city": "Eberstadt",
-      "phone": "07134 4480",
-      "website": "http://www.wolf-weine.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028368/besen-im-weingut-wolf"
-    },
-    {
       "place_id": "g_100028287",
       "title": "Winzerstube Löhe",
       "start": "2026-11-24",
@@ -2985,20 +2971,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028283/besenwirtschaft-alexander-bauer"
     },
     {
-      "place_id": "g_100028306",
-      "title": "Dieterichs Weinstüble",
-      "start": "2026-12-13",
-      "end": "2026-12-14",
-      "lat": 49.1290545,
-      "lon": 9.3254558,
-      "distance_km": 14.1,
-      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
-      "city": "Lehrensteinsfeld",
-      "phone": "07134 3810",
-      "website": "http://www.dieterichs-weinstueble.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
-    },
-    {
       "place_id": "g_100027482",
       "title": "Weinausschank \"zum Benz\"",
       "start": "2026-12-13",
@@ -3011,20 +2983,6 @@
       "phone": "07132 2682",
       "website": "https://besen-benz.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100027482/weinausschank-zum-benz"
-    },
-    {
-      "place_id": "g_100028321",
-      "title": "Weinstube Wieder",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "lat": 49.11972625,
-      "lon": 9.153729343478167,
-      "distance_km": 26.4,
-      "address": "Leingartener Straße 4, 74081 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 30139",
-      "website": "http://www.weinstube-wieder.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
     },
     {
       "place_id": "g_100028312",
@@ -3251,6 +3209,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028290/wengertstube-krner"
     },
     {
+      "place_id": "g_100028368",
+      "title": "Besen im Weingut Wolf",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "lat": 49.1845525,
+      "lon": 9.321388627249968,
+      "distance_km": 13.4,
+      "address": "Weinstraße 23, 74246 Eberstadt",
+      "city": "Eberstadt",
+      "phone": "07134 4480",
+      "website": "http://www.wolf-weine.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028368/besen-im-weingut-wolf"
+    },
+    {
       "place_id": "g_100028306",
       "title": "Dieterichs Weinstüble",
       "start": "2026-12-19",
@@ -3279,6 +3251,34 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028280/weinstube-hrle"
     },
     {
+      "place_id": "g_100028321",
+      "title": "Weinstube Wieder",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "lat": 49.11972625,
+      "lon": 9.153729343478167,
+      "distance_km": 26.4,
+      "address": "Leingartener Straße 4, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 30139",
+      "website": "http://www.weinstube-wieder.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
+    },
+    {
+      "place_id": "g_100028321",
+      "title": "Weinstube Wieder",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "lat": 49.11972625,
+      "lon": 9.153729343478167,
+      "distance_km": 26.4,
+      "address": "Leingartener Straße 4, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 30139",
+      "website": "http://www.weinstube-wieder.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
+    },
+    {
       "place_id": "g_100032586",
       "title": "Der Rutenbieger",
       "start": "2026-12-26",
@@ -3291,6 +3291,20 @@
       "phone": "07132 342200",
       "website": "https://www.der-rutenbieger.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100032586/der-rutenbieger"
+    },
+    {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
     },
     {
       "place_id": "g_100027482",
@@ -3347,6 +3361,20 @@
       "phone": "07136 6426",
       "website": "",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100043601/besenwirtschaft-am-bahndamm"
+    },
+    {
+      "place_id": "g_100028321",
+      "title": "Weinstube Wieder",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "lat": 49.11972625,
+      "lon": 9.153729343478167,
+      "distance_km": 26.4,
+      "address": "Leingartener Straße 4, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 30139",
+      "website": "http://www.weinstube-wieder.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
     },
     {
       "place_id": "g_100028875",
