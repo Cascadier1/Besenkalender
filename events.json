@@ -1,5 +1,5 @@
 {
-  "updated_at": "16.12.2026, 02:06 Uhr",
+  "updated_at": "16.12.2026, 17:09 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -2257,20 +2257,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029135/weinstube-goldener-besen"
     },
     {
-      "place_id": "g_100028322",
-      "title": "Besenwirtschaft Able",
-      "start": "2026-11-18",
-      "end": "2026-11-22",
-      "lat": 49.13472915,
-      "lon": 9.224919023860199,
-      "distance_km": 20.9,
-      "address": "Ludwig-Pfau-Straße 7, 74072 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 86904",
-      "website": "https://www.able-wein.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028322/besenwirtschaft-able"
-    },
-    {
       "place_id": "g_100028342",
       "title": "Kuhberg-Schänke",
       "start": "2026-11-18",
@@ -3265,6 +3251,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
     },
     {
+      "place_id": "g_100028169",
+      "title": "Besenwirtschaft Seyffer",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "lat": 49.1486849,
+      "lon": 9.2881176,
+      "distance_km": 16.1,
+      "address": "Schwabstraße 4, 74189 Weinsberg",
+      "city": "Weinsberg",
+      "phone": "07134 6933",
+      "website": "https://weingut-seyffer.de/pages/besen",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028169/besenwirtschaft-seyffer"
+    },
+    {
       "place_id": "g_100028321",
       "title": "Weinstube Wieder",
       "start": "2026-12-25",
@@ -3319,6 +3319,20 @@
       "phone": "07132 2682",
       "website": "https://besen-benz.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100027482/weinausschank-zum-benz"
+    },
+    {
+      "place_id": "g_100028322",
+      "title": "Besenwirtschaft Able",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "lat": 49.13472915,
+      "lon": 9.224919023860199,
+      "distance_km": 20.9,
+      "address": "Ludwig-Pfau-Straße 7, 74072 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 86904",
+      "website": "https://www.able-wein.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028322/besenwirtschaft-able"
     },
     {
       "place_id": "g_100029427",
@@ -3431,6 +3445,20 @@
       "phone": "07134 6933",
       "website": "https://weingut-seyffer.de/pages/besen",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028169/besenwirtschaft-seyffer"
+    },
+    {
+      "place_id": "g_100028322",
+      "title": "Besenwirtschaft Able",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
+      "lat": 49.13472915,
+      "lon": 9.224919023860199,
+      "distance_km": 20.9,
+      "address": "Ludwig-Pfau-Straße 7, 74072 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 86904",
+      "website": "https://www.able-wein.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028322/besenwirtschaft-able"
     },
     {
       "place_id": "g_100029427",
