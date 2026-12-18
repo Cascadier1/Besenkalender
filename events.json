@@ -1,5 +1,5 @@
 {
-  "updated_at": "17.12.2026, 12:51 Uhr",
+  "updated_at": "18.12.2026, 12:26 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -667,18 +667,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028326/weinausschank-benz-am-wilfensee"
     },
     {
-      "id": "g_100028265",
-      "name": "Weinstube Friedauer",
-      "lat": 49.22054205,
-      "lon": 9.231702963556488,
-      "distance_km": 20.5,
-      "address": "Riedweg 3, 74177 Bad Friedrichshall",
-      "city": "Bad Friedrichshall",
-      "phone": "07136 965729",
-      "website": "http://www.friedauer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028265/weinstube-friedauer"
-    },
-    {
       "id": "g_100028362",
       "name": "Weinausschank Fischer",
       "lat": 49.13913595,
@@ -1121,18 +1109,6 @@
       "phone": "07131 402540",
       "website": "http://www.bioweingut-weinreuter.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028324/weinausschank-zum-weinreuter"
-    },
-    {
-      "id": "g_100028383",
-      "name": "Grötzingers Bauernschänke",
-      "lat": 49.0945544,
-      "lon": 9.0688357,
-      "distance_km": 33.1,
-      "address": "Im Rohracker 3, 74336 Brackenheim",
-      "city": "Brackenheim",
-      "phone": "07135 12774",
-      "website": "http://www.groetzinger.eu/groetzingers-bauernschaenke.html",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028383/grtzingers-bauernschnke"
     },
     {
       "id": "g_100029429",
@@ -1779,34 +1755,6 @@
       "phone": "07133 6552",
       "website": "",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029455/besenwirtschaft-stapf"
-    },
-    {
-      "place_id": "g_100028383",
-      "title": "Grötzingers Bauernschänke",
-      "start": "2026-04-14",
-      "end": "2026-05-25",
-      "lat": 49.0945544,
-      "lon": 9.0688357,
-      "distance_km": 33.1,
-      "address": "Im Rohracker 3, 74336 Brackenheim",
-      "city": "Brackenheim",
-      "phone": "07135 12774",
-      "website": "http://www.groetzinger.eu/groetzingers-bauernschaenke.html",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028383/grtzingers-bauernschnke"
-    },
-    {
-      "place_id": "g_100028383",
-      "title": "Grötzingers Bauernschänke",
-      "start": "2026-05-27",
-      "end": "2026-06-18",
-      "lat": 49.0945544,
-      "lon": 9.0688357,
-      "distance_km": 33.1,
-      "address": "Im Rohracker 3, 74336 Brackenheim",
-      "city": "Brackenheim",
-      "phone": "07135 12774",
-      "website": "http://www.groetzinger.eu/groetzingers-bauernschaenke.html",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028383/grtzingers-bauernschnke"
     },
     {
       "place_id": "g_100028316",
@@ -3307,20 +3255,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028169/besenwirtschaft-seyffer"
     },
     {
-      "place_id": "g_100028265",
-      "title": "Weinstube Friedauer",
-      "start": "2026-12-28",
-      "end": "2026-12-30",
-      "lat": 49.22054205,
-      "lon": 9.231702963556488,
-      "distance_km": 20.5,
-      "address": "Riedweg 3, 74177 Bad Friedrichshall",
-      "city": "Bad Friedrichshall",
-      "phone": "07136 965729",
-      "website": "http://www.friedauer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028265/weinstube-friedauer"
-    },
-    {
       "place_id": "g_100028363",
       "title": "Weinstube Ungerer",
       "start": "2026-12-30",
@@ -3333,20 +3267,6 @@
       "phone": "07949 940690",
       "website": "http://www.weingut-ungerer.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028363/weinstube-ungerer"
-    },
-    {
-      "place_id": "g_100028265",
-      "title": "Weinstube Friedauer",
-      "start": "2027-01-01",
-      "end": "2027-01-04",
-      "lat": 49.22054205,
-      "lon": 9.231702963556488,
-      "distance_km": 20.5,
-      "address": "Riedweg 3, 74177 Bad Friedrichshall",
-      "city": "Bad Friedrichshall",
-      "phone": "07136 965729",
-      "website": "http://www.friedauer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028265/weinstube-friedauer"
     },
     {
       "place_id": "g_100028169",
