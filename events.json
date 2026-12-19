@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026, 12:26 Uhr",
+  "updated_at": "19.12.2026, 11:56 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -667,6 +667,18 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028326/weinausschank-benz-am-wilfensee"
     },
     {
+      "id": "g_100028265",
+      "name": "Weinstube Friedauer",
+      "lat": 49.22054205,
+      "lon": 9.231702963556488,
+      "distance_km": 20.5,
+      "address": "Riedweg 3, 74177 Bad Friedrichshall",
+      "city": "Bad Friedrichshall",
+      "phone": "07136 965729",
+      "website": "http://www.friedauer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028265/weinstube-friedauer"
+    },
+    {
       "id": "g_100028362",
       "name": "Weinausschank Fischer",
       "lat": 49.13913595,
@@ -1109,6 +1121,18 @@
       "phone": "07131 402540",
       "website": "http://www.bioweingut-weinreuter.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028324/weinausschank-zum-weinreuter"
+    },
+    {
+      "id": "g_100028383",
+      "name": "Grötzingers Bauernschänke",
+      "lat": 49.0945544,
+      "lon": 9.0688357,
+      "distance_km": 33.1,
+      "address": "Im Rohracker 3, 74336 Brackenheim",
+      "city": "Brackenheim",
+      "phone": "07135 12774",
+      "website": "http://www.groetzinger.eu/groetzingers-bauernschaenke.html",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028383/grtzingers-bauernschnke"
     },
     {
       "id": "g_100029429",
@@ -1757,6 +1781,34 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029455/besenwirtschaft-stapf"
     },
     {
+      "place_id": "g_100028383",
+      "title": "Grötzingers Bauernschänke",
+      "start": "2026-04-14",
+      "end": "2026-05-25",
+      "lat": 49.0945544,
+      "lon": 9.0688357,
+      "distance_km": 33.1,
+      "address": "Im Rohracker 3, 74336 Brackenheim",
+      "city": "Brackenheim",
+      "phone": "07135 12774",
+      "website": "http://www.groetzinger.eu/groetzingers-bauernschaenke.html",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028383/grtzingers-bauernschnke"
+    },
+    {
+      "place_id": "g_100028383",
+      "title": "Grötzingers Bauernschänke",
+      "start": "2026-05-27",
+      "end": "2026-06-18",
+      "lat": 49.0945544,
+      "lon": 9.0688357,
+      "distance_km": 33.1,
+      "address": "Im Rohracker 3, 74336 Brackenheim",
+      "city": "Brackenheim",
+      "phone": "07135 12774",
+      "website": "http://www.groetzinger.eu/groetzingers-bauernschaenke.html",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028383/grtzingers-bauernschnke"
+    },
+    {
       "place_id": "g_100028316",
       "title": "Weinausschank zur alten Kelter",
       "start": "2026-05-29",
@@ -2247,20 +2299,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100027482/weinausschank-zum-benz"
     },
     {
-      "place_id": "g_100043601",
-      "title": "Besenwirtschaft am Bahndamm",
-      "start": "2026-11-19",
-      "end": "2026-11-22",
-      "lat": 49.24880055,
-      "lon": 9.165015135684174,
-      "distance_km": 26.0,
-      "address": "Jahnstraße 5, 74254 Offenau",
-      "city": "Offenau",
-      "phone": "07136 6426",
-      "website": "",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100043601/besenwirtschaft-am-bahndamm"
-    },
-    {
       "place_id": "g_100029432",
       "title": "Burk's Schlemmerbesen",
       "start": "2026-11-19",
@@ -2415,20 +2453,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028341/die-schnapsdrossel"
     },
     {
-      "place_id": "g_100028324",
-      "title": "Weinausschank Zum Weinreuter",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "lat": 49.1403195,
-      "lon": 9.0915854,
-      "distance_km": 30.4,
-      "address": "Riedhöfe 2, 74211 Leingarten",
-      "city": "Leingarten",
-      "phone": "07131 402540",
-      "website": "http://www.bioweingut-weinreuter.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028324/weinausschank-zum-weinreuter"
-    },
-    {
       "place_id": "g_100028363",
       "title": "Weinstube Ungerer",
       "start": "2026-12-01",
@@ -2553,20 +2577,6 @@
       "phone": "+49 7134 21136",
       "website": "https://www.kupferkruegle.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028314/arnolds-gutes-kupferkrgle"
-    },
-    {
-      "place_id": "g_100028246",
-      "title": "Besenwirtschaft Rolf Heinrich",
-      "start": "2026-12-03",
-      "end": "2026-12-12",
-      "lat": 49.149427349999996,
-      "lon": 9.244366234449021,
-      "distance_km": 19.2,
-      "address": "Riedstraße 23, 74076 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 982240",
-      "website": "https://www.heinrich-wein.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028246/besenwirtschaft-rolf-heinrich"
     },
     {
       "place_id": "g_100028269",
@@ -3227,6 +3237,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
     },
     {
+      "place_id": "g_100028324",
+      "title": "Weinausschank Zum Weinreuter",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "lat": 49.1403195,
+      "lon": 9.0915854,
+      "distance_km": 30.4,
+      "address": "Riedhöfe 2, 74211 Leingarten",
+      "city": "Leingarten",
+      "phone": "07131 402540",
+      "website": "http://www.bioweingut-weinreuter.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028324/weinausschank-zum-weinreuter"
+    },
+    {
       "place_id": "g_100028875",
       "title": "Leissium",
       "start": "2026-12-28",
@@ -3255,6 +3279,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028169/besenwirtschaft-seyffer"
     },
     {
+      "place_id": "g_100028265",
+      "title": "Weinstube Friedauer",
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "lat": 49.22054205,
+      "lon": 9.231702963556488,
+      "distance_km": 20.5,
+      "address": "Riedweg 3, 74177 Bad Friedrichshall",
+      "city": "Bad Friedrichshall",
+      "phone": "07136 965729",
+      "website": "http://www.friedauer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028265/weinstube-friedauer"
+    },
+    {
       "place_id": "g_100028363",
       "title": "Weinstube Ungerer",
       "start": "2026-12-30",
@@ -3267,6 +3305,48 @@
       "phone": "07949 940690",
       "website": "http://www.weingut-ungerer.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028363/weinstube-ungerer"
+    },
+    {
+      "place_id": "g_100028265",
+      "title": "Weinstube Friedauer",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "lat": 49.22054205,
+      "lon": 9.231702963556488,
+      "distance_km": 20.5,
+      "address": "Riedweg 3, 74177 Bad Friedrichshall",
+      "city": "Bad Friedrichshall",
+      "phone": "07136 965729",
+      "website": "http://www.friedauer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028265/weinstube-friedauer"
+    },
+    {
+      "place_id": "g_100028321",
+      "title": "Weinstube Wieder",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "lat": 49.11972625,
+      "lon": 9.153729343478167,
+      "distance_km": 26.4,
+      "address": "Leingartener Straße 4, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 30139",
+      "website": "http://www.weinstube-wieder.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
+    },
+    {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2027-01-02",
+      "end": "2027-01-04",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
     },
     {
       "place_id": "g_100028169",
@@ -3323,6 +3403,20 @@
       "phone": "06269  8015",
       "website": "https://weingut-burg-hornberg.de/weinbau-pavillon/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028291/weinbau-pavillon"
+    },
+    {
+      "place_id": "g_100028324",
+      "title": "Weinausschank Zum Weinreuter",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
+      "lat": 49.1403195,
+      "lon": 9.0915854,
+      "distance_km": 30.4,
+      "address": "Riedhöfe 2, 74211 Leingarten",
+      "city": "Leingarten",
+      "phone": "07131 402540",
+      "website": "http://www.bioweingut-weinreuter.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028324/weinausschank-zum-weinreuter"
     },
     {
       "place_id": "g_100028311",
@@ -3491,6 +3585,20 @@
       "phone": "07947 9433601",
       "website": "https://rebenhof-ff.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028498/frschers-kelterstble"
+    },
+    {
+      "place_id": "g_100028246",
+      "title": "Besenwirtschaft Rolf Heinrich",
+      "start": "2027-01-07",
+      "end": "2027-01-16",
+      "lat": 49.149427349999996,
+      "lon": 9.244366234449021,
+      "distance_km": 19.2,
+      "address": "Riedstraße 23, 74076 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 982240",
+      "website": "https://www.heinrich-wein.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028246/besenwirtschaft-rolf-heinrich"
     },
     {
       "place_id": "g_100028500",
@@ -3715,6 +3823,20 @@
       "phone": "07946 2465",
       "website": "https://www.karl-busch.com/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028288/weinstube-busch"
+    },
+    {
+      "place_id": "g_100043601",
+      "title": "Besenwirtschaft am Bahndamm",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "lat": 49.24880055,
+      "lon": 9.165015135684174,
+      "distance_km": 26.0,
+      "address": "Jahnstraße 5, 74254 Offenau",
+      "city": "Offenau",
+      "phone": "07136 6426",
+      "website": "",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100043601/besenwirtschaft-am-bahndamm"
     },
     {
       "place_id": "g_100031236",
