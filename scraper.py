@@ -1,4 +1,5 @@
 import requests
+import time
 import json
 import math
 import re
@@ -183,6 +184,44 @@ def extract_contact_info(html_text):
 
     return street, zip_code, city, phone, website
 
+def fetch_with_retry(session, url, timeout=20, attempts=4):
+    """Lädt eine URL mit Wiederholungen bei vorübergehenden Fehlern.
+
+    Wiederholt bei Verbindungsfehlern/Timeouts und bei HTTP 403, 408, 429
+    sowie 5xx (Abwehr- bzw. Serverfehler), mit Wartezeiten von 5, 15 und
+    30 Sekunden. Ein Retry-After-Hinweis des Servers wird berücksichtigt
+    (höchstens 60 Sekunden). Andere HTTP-Fehler brechen sofort ab.
+    """
+    retryable_status = {403, 408, 429, 500, 502, 503, 504}
+    last_error = None
+
+    for attempt in range(1, attempts + 1):
+        wait = (5, 15, 30)[min(attempt - 1, 2)]
+        try:
+            response = session.get(url, timeout=timeout)
+        except requests.RequestException as exc:
+            last_error = exc
+        else:
+            if response.status_code < 400:
+                return response
+            if response.status_code not in retryable_status:
+                response.raise_for_status()
+            last_error = requests.HTTPError(
+                f"HTTP {response.status_code} für {url}", response=response
+            )
+            retry_after = response.headers.get("Retry-After", "")
+            if retry_after.isdigit():
+                wait = min(max(wait, int(retry_after)), 60)
+
+        if attempt < attempts:
+            print(
+                f"Portal-Abruf fehlgeschlagen (Versuch {attempt}/{attempts}): "
+                f"{last_error}. Neuer Versuch in {wait:.0f} s ..."
+            )
+            time.sleep(wait)
+
+    raise last_error
+
 def main():
     base_url = "https://www.besenstimme.de"
     portal_url = f"{base_url}/de/besenstimme/wlan/portal"
@@ -195,8 +234,7 @@ def main():
     session.headers.update(headers)
 
     print("1. Lade Portal-Übersicht von besenstimme.de...")
-    r = session.get(portal_url, timeout=20)
-    r.raise_for_status()
+    r = fetch_with_retry(session, portal_url, timeout=20)
 
     matches = re.findall(r'(/(?:de|cs)/besenstimme/wlan/detail/Gastro/(g_\d+)[^"\'\s<>]*)', r.text)
     seen_ids = set()
