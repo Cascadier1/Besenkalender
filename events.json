@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12.2026, 11:56 Uhr",
+  "updated_at": "20.12.2026, 21:26 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -101,18 +101,6 @@
       "phone": "07941 958350",
       "website": "http://www.baldeles-weinstube.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028369/baldeles-weinstube"
-    },
-    {
-      "id": "g_100028233",
-      "name": "Weinstube Borth",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     },
     {
       "id": "g_100028313",
@@ -521,18 +509,6 @@
       "phone": "07132 2448",
       "website": "https://winzerstube-lohe.business.site/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028287/winzerstube-lhe"
-    },
-    {
-      "id": "g_100030044",
-      "name": "Weinstube Volz",
-      "lat": 49.243988994910694,
-      "lon": 9.28966999053955,
-      "distance_km": 17.4,
-      "address": "Hofäcker 1, 74229 Oedheim",
-      "city": "Oedheim",
-      "phone": "",
-      "website": "https://creativecommons.org/publicdomain/mark/1.0/deed.de",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030044/weinstube-volz"
     },
     {
       "id": "g_100032586",
@@ -2985,20 +2961,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028320/kupferzeller-besen"
     },
     {
-      "place_id": "g_100030044",
-      "title": "Weinstube Volz",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "lat": 49.243988994910694,
-      "lon": 9.28966999053955,
-      "distance_km": 17.4,
-      "address": "Hofäcker 1, 74229 Oedheim",
-      "city": "Oedheim",
-      "phone": "",
-      "website": "https://creativecommons.org/publicdomain/mark/1.0/deed.de",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030044/weinstube-volz"
-    },
-    {
       "place_id": "g_100028497",
       "title": "Besenwirtschaft Gall & Niklas",
       "start": "2026-12-18",
@@ -3559,20 +3521,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028339/weinstube-politschek"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-01-07",
-      "end": "2027-01-10",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028498",
       "title": "Fröscher’s Kelterstüble",
       "start": "2027-01-07",
@@ -3797,20 +3745,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-01-21",
-      "end": "2027-01-24",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028288",
       "title": "Weinstube Busch",
       "start": "2027-01-21",
@@ -3867,20 +3801,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028536/zur-weintenne"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-02-04",
-      "end": "2027-02-07",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100031236",
       "title": "Weingasthaus Burgblick",
       "start": "2027-02-10",
@@ -3893,20 +3813,6 @@
       "phone": "01783664466",
       "website": "http://www.weingasthaus-burgblick.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100031236/weingasthaus-burgblick"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-02-18",
-      "end": "2027-02-21",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     },
     {
       "place_id": "g_100028319",
@@ -3965,34 +3871,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-03-18",
-      "end": "2027-03-21",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-04-01",
-      "end": "2027-04-04",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028536",
       "title": "Zur Weintenne",
       "start": "2027-04-06",
@@ -4005,34 +3883,6 @@
       "phone": "0791 491011",
       "website": "http://zur-weintenne.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028536/zur-weintenne"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-04-22",
-      "end": "2027-04-25",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-05-06",
-      "end": "2027-05-09",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     },
     {
       "place_id": "g_100028319",
@@ -4049,34 +3899,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-06-03",
-      "end": "2027-06-06",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-06-17",
-      "end": "2027-06-20",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028319",
       "title": "Gutsausschank Laicher",
       "start": "2027-06-29",
@@ -4089,20 +3911,6 @@
       "phone": "07134 3374",
       "website": "http://www.weingut-laicher.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-07-22",
-      "end": "2027-07-25",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     }
   ]
 }
