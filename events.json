@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12.2026, 13:39 Uhr",
+  "updated_at": "31.12.2026, 14:02 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -631,18 +631,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100036308/weingut-ga-heinrich-wein-dine"
     },
     {
-      "id": "g_100028280",
-      "name": "Weinstube Härle",
-      "lat": 49.070157699999996,
-      "lon": 9.291509851351417,
-      "distance_km": 19.6,
-      "address": "Heinrieter Straße 12, 74232 Abstatt",
-      "city": "Abstatt",
-      "phone": "07062 96548",
-      "website": "http://www.weingut-abstatt.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028280/weinstube-hrle"
-    },
-    {
       "id": "g_100027482",
       "name": "Weinausschank \"zum Benz\"",
       "lat": 49.1905026,
@@ -739,16 +727,16 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028536/zur-weintenne"
     },
     {
-      "id": "g_100028312",
-      "name": "Weinstube \"Zur Bütte\"",
-      "lat": 49.0386055,
-      "lon": 9.3052583,
-      "distance_km": 21.2,
-      "address": "Winzerhausener Weg 22, 71717 Beilstein",
-      "city": "Beilstein",
-      "phone": "+49 7062 / 3725",
-      "website": "https://weingut-krohmer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028312/weinstube-zur-btte"
+      "id": "g_100029427",
+      "name": "Weinstube am Petersberg",
+      "lat": 49.0282006,
+      "lon": 9.3208066,
+      "distance_km": 21.3,
+      "address": "Eselsweg 17, 71720 Oberstenfeld",
+      "city": "Oberstenfeld",
+      "phone": "07062 3409",
+      "website": "https://www.weinstube-am-petersberg.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029427/weinstube-am-petersberg"
     },
     {
       "id": "g_100028384",
@@ -809,18 +797,6 @@
       "phone": "07131 9732722",
       "website": "http://www.goetz-flein.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028540/weinstube-gtz"
-    },
-    {
-      "id": "g_100029456",
-      "name": "Weinstube Klee 1",
-      "lat": 49.06246425,
-      "lon": 9.237930607511558,
-      "distance_km": 23.2,
-      "address": "Klee 1, 74360 Ilsfeld",
-      "city": "Ilsfeld",
-      "phone": "07062 978940",
-      "website": "https://www.weingut-golter.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029456/weinstube-klee-1"
     },
     {
       "id": "g_100028283",
@@ -953,18 +929,6 @@
       "phone": "06269 599",
       "website": "https://gasthaus-zum-kreuz.info/html/01welcome/welcome.html",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100031376/gasthaus-zum-kreuz"
-    },
-    {
-      "id": "g_100028323",
-      "name": "Weinausschank J.G. Kurz",
-      "lat": 49.1147776,
-      "lon": 9.1671229257187,
-      "distance_km": 25.6,
-      "address": "Kelterweg 15, 74081 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "",
-      "website": "",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028323/weinausschank-jg-kurz"
     },
     {
       "id": "g_100028174",
@@ -1241,18 +1205,6 @@
       "phone": "0174 2439613",
       "website": "http://www.leiterwaegele.com/leiterwaegele/index.php/startseite.html",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029444/besen-leiterwgele"
-    },
-    {
-      "id": "g_100028295",
-      "name": "Sonnenbergbesen",
-      "lat": 49.13081871702051,
-      "lon": 8.981924057006836,
-      "distance_km": 38.4,
-      "address": "Sonnenberghof 1, 74193 Schwaigern",
-      "city": "Schwaigern",
-      "phone": "07138 67177",
-      "website": "http://www.willundwürz.de/sonnenbergbesen.html",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028295/sonnenbergbesen"
     },
     {
       "id": "g_100028340",
@@ -1807,20 +1759,6 @@
       "phone": "06269 692",
       "website": "https://www.weinausschank-zuraltenkelter.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028316/weinausschank-zur-alten-kelter"
-    },
-    {
-      "place_id": "g_100029456",
-      "title": "Weinstube Klee 1",
-      "start": "2026-07-02",
-      "end": "2026-07-05",
-      "lat": 49.06246425,
-      "lon": 9.237930607511558,
-      "distance_km": 23.2,
-      "address": "Klee 1, 74360 Ilsfeld",
-      "city": "Ilsfeld",
-      "phone": "07062 978940",
-      "website": "https://www.weingut-golter.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029456/weinstube-klee-1"
     },
     {
       "place_id": "g_100036308",
@@ -2677,20 +2615,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100027482/weinausschank-zum-benz"
     },
     {
-      "place_id": "g_100028295",
-      "title": "Sonnenbergbesen",
-      "start": "2026-12-14",
-      "end": "2026-12-18",
-      "lat": 49.13081871702051,
-      "lon": 8.981924057006836,
-      "distance_km": 38.4,
-      "address": "Sonnenberghof 1, 74193 Schwaigern",
-      "city": "Schwaigern",
-      "phone": "07138 67177",
-      "website": "http://www.willundwürz.de/sonnenbergbesen.html",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028295/sonnenbergbesen"
-    },
-    {
       "place_id": "g_100031236",
       "title": "Weingasthaus Burgblick",
       "start": "2026-12-16",
@@ -2831,20 +2755,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030044/weinstube-volz"
     },
     {
-      "place_id": "g_100028497",
-      "title": "Besenwirtschaft Gall & Niklas",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "lat": 49.11305431842249,
-      "lon": 9.215919971466064,
-      "distance_km": 22.2,
-      "address": "Im Linsenbuckel 1, 74081 Heilbronn",
-      "city": "Heilbronn",
-      "phone": "07131 8978503",
-      "website": "https://gall-niklas.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028497/besenwirtschaft-gall-niklas"
-    },
-    {
       "place_id": "g_100028341",
       "title": "Die Schnapsdrossel",
       "start": "2026-12-19",
@@ -2885,20 +2795,6 @@
       "phone": "07134 4480",
       "website": "http://www.wolf-weine.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028368/besen-im-weingut-wolf"
-    },
-    {
-      "place_id": "g_100028280",
-      "title": "Weinstube Härle",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "lat": 49.070157699999996,
-      "lon": 9.291509851351417,
-      "distance_km": 19.6,
-      "address": "Heinrieter Straße 12, 74232 Abstatt",
-      "city": "Abstatt",
-      "phone": "07062 96548",
-      "website": "http://www.weingut-abstatt.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028280/weinstube-hrle"
     },
     {
       "place_id": "g_100028169",
@@ -2969,6 +2865,20 @@
       "phone": "07131 86904",
       "website": "https://www.able-wein.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028322/besenwirtschaft-able"
+    },
+    {
+      "place_id": "g_100029427",
+      "title": "Weinstube am Petersberg",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "lat": 49.0282006,
+      "lon": 9.3208066,
+      "distance_km": 21.3,
+      "address": "Eselsweg 17, 71720 Oberstenfeld",
+      "city": "Oberstenfeld",
+      "phone": "07062 3409",
+      "website": "https://www.weinstube-am-petersberg.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029427/weinstube-am-petersberg"
     },
     {
       "place_id": "g_100028342",
@@ -3153,6 +3063,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028322/besenwirtschaft-able"
     },
     {
+      "place_id": "g_100029427",
+      "title": "Weinstube am Petersberg",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
+      "lat": 49.0282006,
+      "lon": 9.3208066,
+      "distance_km": 21.3,
+      "address": "Eselsweg 17, 71720 Oberstenfeld",
+      "city": "Oberstenfeld",
+      "phone": "07062 3409",
+      "website": "https://www.weinstube-am-petersberg.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029427/weinstube-am-petersberg"
+    },
+    {
       "place_id": "g_100029455",
       "title": "Besenwirtschaft Stapf",
       "start": "2027-01-02",
@@ -3279,18 +3203,18 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028536/zur-weintenne"
     },
     {
-      "place_id": "g_100028312",
-      "title": "Weinstube \"Zur Bütte\"",
+      "place_id": "g_100028497",
+      "title": "Besenwirtschaft Gall & Niklas",
       "start": "2027-01-05",
-      "end": "2027-01-12",
-      "lat": 49.0386055,
-      "lon": 9.3052583,
-      "distance_km": 21.2,
-      "address": "Winzerhausener Weg 22, 71717 Beilstein",
-      "city": "Beilstein",
-      "phone": "+49 7062 / 3725",
-      "website": "https://weingut-krohmer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028312/weinstube-zur-btte"
+      "end": "2027-01-08",
+      "lat": 49.11305431842249,
+      "lon": 9.215919971466064,
+      "distance_km": 22.2,
+      "address": "Im Linsenbuckel 1, 74081 Heilbronn",
+      "city": "Heilbronn",
+      "phone": "07131 8978503",
+      "website": "https://gall-niklas.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028497/besenwirtschaft-gall-niklas"
     },
     {
       "place_id": "g_100028269",
@@ -3781,20 +3705,6 @@
       "phone": "0791 491011",
       "website": "http://zur-weintenne.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028536/zur-weintenne"
-    },
-    {
-      "place_id": "g_100028312",
-      "title": "Weinstube \"Zur Bütte\"",
-      "start": "2027-02-02",
-      "end": "2027-02-09",
-      "lat": 49.0386055,
-      "lon": 9.3052583,
-      "distance_km": 21.2,
-      "address": "Winzerhausener Weg 22, 71717 Beilstein",
-      "city": "Beilstein",
-      "phone": "+49 7062 / 3725",
-      "website": "https://weingut-krohmer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028312/weinstube-zur-btte"
     },
     {
       "place_id": "g_100028233",
