@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027, 14:21 Uhr",
+  "updated_at": "02.01.2027, 13:15 Uhr",
   "center": {
     "name": "Pfedelbach",
     "lat": 49.1764,
@@ -103,40 +103,16 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028369/baldeles-weinstube"
     },
     {
-      "id": "g_100028233",
-      "name": "Weinstube Borth",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "id": "g_100028313",
-      "name": "Besenwirtschaft Birkert",
-      "lat": 49.163941550000004,
-      "lon": 9.450160936757428,
-      "distance_km": 4.3,
-      "address": "Unterheimbacher Straße 28, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "+49 7946 484",
-      "website": "https://www.weingut-birkert.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028313/besenwirtschaft-birkert"
-    },
-    {
-      "id": "g_100028284",
-      "name": "Weinstube Lederer",
-      "lat": 49.1412919,
-      "lon": 9.4655766,
-      "distance_km": 4.9,
-      "address": "Weinsteige 6, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2185",
-      "website": "https://www.weingut-lederer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028284/weinstube-lederer"
+      "id": "g_100028363",
+      "name": "Weinstube Ungerer",
+      "lat": 49.1474797,
+      "lon": 9.5513848,
+      "distance_km": 4.6,
+      "address": "Harsberger Straße 15, 74629 Pfedelbach",
+      "city": "Pfedelbach",
+      "phone": "07949 940690",
+      "website": "http://www.weingut-ungerer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028363/weinstube-ungerer"
     },
     {
       "id": "g_100028289",
@@ -163,16 +139,16 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029493/weingut-weibler"
     },
     {
-      "id": "g_100028309",
-      "name": "Weingut und Weinstube Schwab",
-      "lat": 49.169275999999996,
-      "lon": 9.385850533524586,
-      "distance_km": 8.7,
-      "address": "Wassergasse 2, 74626 Bretzfeld",
+      "id": "g_100028327",
+      "name": "Weinausschank Banzhaf",
+      "lat": 49.191269899999995,
+      "lon": 9.391272741201714,
+      "distance_km": 8.5,
+      "address": "Wengertstraße 16, 74626 Bretzfeld",
       "city": "Bretzfeld",
-      "phone": "07946 1418",
-      "website": "https://schwab-wein.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028309/weingut-und-weinstube-schwab"
+      "phone": "07946 1530",
+      "website": "http://www.besen-banzhaf.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028327/weinausschank-banzhaf"
     },
     {
       "id": "g_100028502",
@@ -185,18 +161,6 @@
       "phone": "07130 450128",
       "website": "http://www.weingut-gruber.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028502/gutsgasthof-gruber"
-    },
-    {
-      "id": "g_100028288",
-      "name": "Weinstube Busch",
-      "lat": 49.1707511,
-      "lon": 9.3756886,
-      "distance_km": 9.5,
-      "address": "Greuthof 1, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2465",
-      "website": "https://www.karl-busch.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028288/weinstube-busch"
     },
     {
       "id": "g_100028325",
@@ -343,6 +307,18 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028314/arnolds-gutes-kupferkrgle"
     },
     {
+      "id": "g_100028306",
+      "name": "Dieterichs Weinstüble",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
+    },
+    {
       "id": "g_100028539",
       "name": "Weingut & Besenwirtschaft Burkhardt",
       "lat": 49.14785925,
@@ -473,18 +449,6 @@
       "phone": "07132 6214",
       "website": "https://www.haberkern-betz.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029135/weinstube-goldener-besen"
-    },
-    {
-      "id": "g_100028287",
-      "name": "Winzerstube Löhe",
-      "lat": 49.1709217,
-      "lon": 9.265742982401054,
-      "distance_km": 17.4,
-      "address": "Friedenstraße 27/1, 74235 Erlenbach",
-      "city": "Erlenbach",
-      "phone": "07132 2448",
-      "website": "https://winzerstube-lohe.business.site/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028287/winzerstube-lhe"
     },
     {
       "id": "g_100030044",
@@ -1063,6 +1027,18 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029448/weinstube-unser"
     },
     {
+      "id": "g_100022875",
+      "name": "Zum Weingärtner",
+      "lat": 49.029042849999996,
+      "lon": 9.15467975,
+      "distance_km": 30.4,
+      "address": "Kirchheimer Straße 14, 74376 Gemmrigheim",
+      "city": "Gemmrigheim",
+      "phone": "07143 93394",
+      "website": "https://www.besenwirtschaft-weingaertner.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100022875/zum-weingrtner"
+    },
+    {
       "id": "g_100028324",
       "name": "Weinausschank Zum Weinreuter",
       "lat": 49.1403195,
@@ -1135,18 +1111,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028297/uffm-scheuraboda"
     },
     {
-      "id": "g_100029670",
-      "name": "Besenwirtschaft \"Zum Rädle\"",
-      "lat": 49.10796925,
-      "lon": 9.048391694265312,
-      "distance_km": 34.1,
-      "address": "Gänsberg 20, 74336 Brackenheim",
-      "city": "Brackenheim",
-      "phone": "07135 4804",
-      "website": "http://www.weingut-seiter.de/index.htm",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029670/besenwirtschaft-zum-raedle"
-    },
-    {
       "id": "g_100029454",
       "name": "Besenwirtschaft Schwalbennest",
       "lat": 48.9874436,
@@ -1207,6 +1171,30 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028295/sonnenbergbesen"
     },
     {
+      "id": "g_100028340",
+      "name": "Wengerthäusle Katzer",
+      "lat": 49.0013882,
+      "lon": 9.0146363,
+      "distance_km": 40.7,
+      "address": "Ochsenbacher Straße 46, 74343 Sachsenheim",
+      "city": "Sachsenheim",
+      "phone": "07147 272035",
+      "website": "http://www.weingut-katzer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028340/wengerthusle-katzer"
+    },
+    {
+      "id": "g_100029449",
+      "name": "Weinausschank Ochsenburger Besen",
+      "lat": 49.0794781,
+      "lon": 8.8974253,
+      "distance_km": 45.5,
+      "address": "Bühlweinberg 1, 74374 Zaberfeld",
+      "city": "Zaberfeld",
+      "phone": "07046 2284",
+      "website": "https://www.ochsenburgerbesen-und-gaestehof.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029449/weinausschank-ochsenburger-besen"
+    },
+    {
       "id": "g_100029457",
       "name": "Weinstube Plag",
       "lat": 49.086156,
@@ -1261,6 +1249,20 @@
       "phone": "07138 8694",
       "website": "http://www.besenwirtschaft-schwaigern.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028533/mllers-wengertstble"
+    },
+    {
+      "place_id": "g_100029449",
+      "title": "Weinausschank Ochsenburger Besen",
+      "start": "2023-02-03",
+      "end": "2023-02-06",
+      "lat": 49.0794781,
+      "lon": 8.8974253,
+      "distance_km": 45.5,
+      "address": "Bühlweinberg 1, 74374 Zaberfeld",
+      "city": "Zaberfeld",
+      "phone": "07046 2284",
+      "website": "https://www.ochsenburgerbesen-und-gaestehof.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029449/weinausschank-ochsenburger-besen"
     },
     {
       "place_id": "g_100029715",
@@ -1331,6 +1333,20 @@
       "phone": "0174 2439613",
       "website": "http://www.leiterwaegele.com/leiterwaegele/index.php/startseite.html",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029444/besen-leiterwgele"
+    },
+    {
+      "place_id": "g_100029449",
+      "title": "Weinausschank Ochsenburger Besen",
+      "start": "2023-06-24",
+      "end": "2023-06-25",
+      "lat": 49.0794781,
+      "lon": 8.8974253,
+      "distance_km": 45.5,
+      "address": "Bühlweinberg 1, 74374 Zaberfeld",
+      "city": "Zaberfeld",
+      "phone": "07046 2284",
+      "website": "https://www.ochsenburgerbesen-und-gaestehof.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029449/weinausschank-ochsenburger-besen"
     },
     {
       "place_id": "g_100031376",
@@ -1795,20 +1811,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028264/aries-besenwirtschaft"
     },
     {
-      "place_id": "g_100029670",
-      "title": "Besenwirtschaft \"Zum Rädle\"",
-      "start": "2026-10-15",
-      "end": "2026-10-18",
-      "lat": 49.10796925,
-      "lon": 9.048391694265312,
-      "distance_km": 34.1,
-      "address": "Gänsberg 20, 74336 Brackenheim",
-      "city": "Brackenheim",
-      "phone": "07135 4804",
-      "website": "http://www.weingut-seiter.de/index.htm",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029670/besenwirtschaft-zum-raedle"
-    },
-    {
       "place_id": "g_100028370",
       "title": "Besenwirtschaft Spundloch",
       "start": "2026-10-30",
@@ -2061,18 +2063,18 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029135/weinstube-goldener-besen"
     },
     {
-      "place_id": "g_100028288",
-      "title": "Weinstube Busch",
-      "start": "2026-11-19",
+      "place_id": "g_100022875",
+      "title": "Zum Weingärtner",
+      "start": "2026-11-18",
       "end": "2026-11-22",
-      "lat": 49.1707511,
-      "lon": 9.3756886,
-      "distance_km": 9.5,
-      "address": "Greuthof 1, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2465",
-      "website": "https://www.karl-busch.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028288/weinstube-busch"
+      "lat": 49.029042849999996,
+      "lon": 9.15467975,
+      "distance_km": 30.4,
+      "address": "Kirchheimer Straße 14, 74376 Gemmrigheim",
+      "city": "Gemmrigheim",
+      "phone": "07143 93394",
+      "website": "https://www.besenwirtschaft-weingaertner.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100022875/zum-weingrtner"
     },
     {
       "place_id": "g_100027482",
@@ -2103,48 +2105,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029432/burks-schlemmerbesen"
     },
     {
-      "place_id": "g_100029670",
-      "title": "Besenwirtschaft \"Zum Rädle\"",
-      "start": "2026-11-19",
-      "end": "2026-11-22",
-      "lat": 49.10796925,
-      "lon": 9.048391694265312,
-      "distance_km": 34.1,
-      "address": "Gänsberg 20, 74336 Brackenheim",
-      "city": "Brackenheim",
-      "phone": "07135 4804",
-      "website": "http://www.weingut-seiter.de/index.htm",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100029670/besenwirtschaft-zum-raedle"
-    },
-    {
-      "place_id": "g_100028287",
-      "title": "Winzerstube Löhe",
-      "start": "2026-11-24",
-      "end": "2026-11-26",
-      "lat": 49.1709217,
-      "lon": 9.265742982401054,
-      "distance_km": 17.4,
-      "address": "Friedenstraße 27/1, 74235 Erlenbach",
-      "city": "Erlenbach",
-      "phone": "07132 2448",
-      "website": "https://winzerstube-lohe.business.site/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028287/winzerstube-lhe"
-    },
-    {
-      "place_id": "g_100028309",
-      "title": "Weingut und Weinstube Schwab",
-      "start": "2026-11-25",
-      "end": "2026-11-29",
-      "lat": 49.169275999999996,
-      "lon": 9.385850533524586,
-      "distance_km": 8.7,
-      "address": "Wassergasse 2, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 1418",
-      "website": "https://schwab-wein.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028309/weingut-und-weinstube-schwab"
-    },
-    {
       "place_id": "g_100031236",
       "title": "Weingasthaus Burgblick",
       "start": "2026-11-25",
@@ -2173,6 +2133,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028268/weinausschank-zum-engel"
     },
     {
+      "place_id": "g_100022875",
+      "title": "Zum Weingärtner",
+      "start": "2026-11-25",
+      "end": "2026-11-29",
+      "lat": 49.029042849999996,
+      "lon": 9.15467975,
+      "distance_km": 30.4,
+      "address": "Kirchheimer Straße 14, 74376 Gemmrigheim",
+      "city": "Gemmrigheim",
+      "phone": "07143 93394",
+      "website": "https://www.besenwirtschaft-weingaertner.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100022875/zum-weingrtner"
+    },
+    {
       "place_id": "g_100028384",
       "title": "Besen Weingut Springer",
       "start": "2026-11-26",
@@ -2199,6 +2173,20 @@
       "phone": "07941 36073",
       "website": "http://www.dieschnapsdrossel.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028341/die-schnapsdrossel"
+    },
+    {
+      "place_id": "g_100028363",
+      "title": "Weinstube Ungerer",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "lat": 49.1474797,
+      "lon": 9.5513848,
+      "distance_km": 4.6,
+      "address": "Harsberger Straße 15, 74629 Pfedelbach",
+      "city": "Pfedelbach",
+      "phone": "07949 940690",
+      "website": "http://www.weingut-ungerer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028363/weinstube-ungerer"
     },
     {
       "place_id": "g_100028326",
@@ -2341,6 +2329,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030186/weinstube-bayer"
     },
     {
+      "place_id": "g_100028327",
+      "title": "Weinausschank Banzhaf",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "lat": 49.191269899999995,
+      "lon": 9.391272741201714,
+      "distance_km": 8.5,
+      "address": "Wengertstraße 16, 74626 Bretzfeld",
+      "city": "Bretzfeld",
+      "phone": "07946 1530",
+      "website": "http://www.besen-banzhaf.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028327/weinausschank-banzhaf"
+    },
+    {
       "place_id": "g_100027482",
       "title": "Weinausschank \"zum Benz\"",
       "start": "2026-12-07",
@@ -2353,20 +2355,6 @@
       "phone": "07132 2682",
       "website": "https://besen-benz.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100027482/weinausschank-zum-benz"
-    },
-    {
-      "place_id": "g_100028284",
-      "title": "Weinstube Lederer",
-      "start": "2026-12-08",
-      "end": "2026-12-13",
-      "lat": 49.1412919,
-      "lon": 9.4655766,
-      "distance_km": 4.9,
-      "address": "Weinsteige 6, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2185",
-      "website": "https://www.weingut-lederer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028284/weinstube-lederer"
     },
     {
       "place_id": "g_100022864",
@@ -2395,6 +2383,20 @@
       "phone": "07131 89325",
       "website": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028362/weinausschank-fischer"
+    },
+    {
+      "place_id": "g_100028340",
+      "title": "Wengerthäusle Katzer",
+      "start": "2026-12-08",
+      "end": "2026-12-19",
+      "lat": 49.0013882,
+      "lon": 9.0146363,
+      "distance_km": 40.7,
+      "address": "Ochsenbacher Straße 46, 74343 Sachsenheim",
+      "city": "Sachsenheim",
+      "phone": "07147 272035",
+      "website": "http://www.weingut-katzer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028340/wengerthusle-katzer"
     },
     {
       "place_id": "g_100028498",
@@ -2705,6 +2707,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100032586/der-rutenbieger"
     },
     {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
+    },
+    {
       "place_id": "g_100027482",
       "title": "Weinausschank \"zum Benz\"",
       "start": "2026-12-27",
@@ -2845,6 +2861,20 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028496/weingut-berthold"
     },
     {
+      "place_id": "g_100028363",
+      "title": "Weinstube Ungerer",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "lat": 49.1474797,
+      "lon": 9.5513848,
+      "distance_km": 4.6,
+      "address": "Harsberger Straße 15, 74629 Pfedelbach",
+      "city": "Pfedelbach",
+      "phone": "07949 940690",
+      "website": "http://www.weingut-ungerer.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028363/weinstube-ungerer"
+    },
+    {
       "place_id": "g_100028265",
       "title": "Weinstube Friedauer",
       "start": "2027-01-01",
@@ -2871,6 +2901,20 @@
       "phone": "07131 30139",
       "website": "http://www.weinstube-wieder.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
+    },
+    {
+      "place_id": "g_100028306",
+      "title": "Dieterichs Weinstüble",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
+      "lat": 49.1290545,
+      "lon": 9.3254558,
+      "distance_km": 14.1,
+      "address": "Ellhofener Str. 5, 74251 Lehrensteinsfeld",
+      "city": "Lehrensteinsfeld",
+      "phone": "07134 3810",
+      "website": "http://www.dieterichs-weinstueble.de/",
+      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028306/dieterichs-weinstble"
     },
     {
       "place_id": "g_100028169",
@@ -2957,20 +3001,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028311/zum-hoelzernen-besen"
     },
     {
-      "place_id": "g_100028287",
-      "title": "Winzerstube Löhe",
-      "start": "2027-01-03",
-      "end": "2027-01-05",
-      "lat": 49.1709217,
-      "lon": 9.265742982401054,
-      "distance_km": 17.4,
-      "address": "Friedenstraße 27/1, 74235 Erlenbach",
-      "city": "Erlenbach",
-      "phone": "07132 2448",
-      "website": "https://winzerstube-lohe.business.site/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028287/winzerstube-lhe"
-    },
-    {
       "place_id": "g_100027482",
       "title": "Weinausschank \"zum Benz\"",
       "start": "2027-01-03",
@@ -3011,20 +3041,6 @@
       "phone": "06269  8015",
       "website": "https://weingut-burg-hornberg.de/weinbau-pavillon/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028291/weinbau-pavillon"
-    },
-    {
-      "place_id": "g_100028313",
-      "title": "Besenwirtschaft Birkert",
-      "start": "2027-01-05",
-      "end": "2027-01-05",
-      "lat": 49.163941550000004,
-      "lon": 9.450160936757428,
-      "distance_km": 4.3,
-      "address": "Unterheimbacher Straße 28, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "+49 7946 484",
-      "website": "https://www.weingut-birkert.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028313/besenwirtschaft-birkert"
     },
     {
       "place_id": "g_100028536",
@@ -3167,20 +3183,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-01-07",
-      "end": "2027-01-10",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028498",
       "title": "Fröscher’s Kelterstüble",
       "start": "2027-01-07",
@@ -3307,20 +3309,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028321/weinstube-wieder"
     },
     {
-      "place_id": "g_100028284",
-      "title": "Weinstube Lederer",
-      "start": "2027-01-12",
-      "end": "2027-01-17",
-      "lat": 49.1412919,
-      "lon": 9.4655766,
-      "distance_km": 4.9,
-      "address": "Weinsteige 6, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2185",
-      "website": "https://www.weingut-lederer.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028284/weinstube-lederer"
-    },
-    {
       "place_id": "g_100028326",
       "title": "Weinausschank Benz am Wilfensee",
       "start": "2027-01-12",
@@ -3333,20 +3321,6 @@
       "phone": "07132 18299",
       "website": "http://www.weingut-benz-wilfensee.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028326/weinausschank-benz-am-wilfensee"
-    },
-    {
-      "place_id": "g_100028309",
-      "title": "Weingut und Weinstube Schwab",
-      "start": "2027-01-13",
-      "end": "2027-01-17",
-      "lat": 49.169275999999996,
-      "lon": 9.385850533524586,
-      "distance_km": 8.7,
-      "address": "Wassergasse 2, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 1418",
-      "website": "https://schwab-wein.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028309/weingut-und-weinstube-schwab"
     },
     {
       "place_id": "g_100031236",
@@ -3447,34 +3421,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-01-21",
-      "end": "2027-01-24",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028288",
-      "title": "Weinstube Busch",
-      "start": "2027-01-21",
-      "end": "2027-01-24",
-      "lat": 49.1707511,
-      "lon": 9.3756886,
-      "distance_km": 9.5,
-      "address": "Greuthof 1, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2465",
-      "website": "https://www.karl-busch.com/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028288/weinstube-busch"
-    },
-    {
       "place_id": "g_100028174",
       "title": "Wahl's Kuhstall",
       "start": "2027-01-21",
@@ -3573,20 +3519,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028312/weinstube-zur-btte"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-02-04",
-      "end": "2027-02-07",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028289",
       "title": "Weinstube Weihbrecht",
       "start": "2027-02-04",
@@ -3613,20 +3545,6 @@
       "phone": "01783664466",
       "website": "http://www.weingasthaus-burgblick.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100031236/weingasthaus-burgblick"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-02-18",
-      "end": "2027-02-21",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     },
     {
       "place_id": "g_100028319",
@@ -3685,34 +3603,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-03-18",
-      "end": "2027-03-21",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-04-01",
-      "end": "2027-04-04",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028536",
       "title": "Zur Weintenne",
       "start": "2027-04-06",
@@ -3725,20 +3615,6 @@
       "phone": "0791 491011",
       "website": "http://zur-weintenne.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028536/zur-weintenne"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-04-22",
-      "end": "2027-04-25",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     },
     {
       "place_id": "g_100030808",
@@ -3755,20 +3631,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100030808/moststraussen-hofmann"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-05-06",
-      "end": "2027-05-09",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028319",
       "title": "Gutsausschank Laicher",
       "start": "2027-05-25",
@@ -3783,34 +3645,6 @@
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
     },
     {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-06-03",
-      "end": "2027-06-06",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-06-17",
-      "end": "2027-06-20",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
-    },
-    {
       "place_id": "g_100028319",
       "title": "Gutsausschank Laicher",
       "start": "2027-06-29",
@@ -3823,20 +3657,6 @@
       "phone": "07134 3374",
       "website": "http://www.weingut-laicher.de/",
       "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028319/gutsausschank-laicher"
-    },
-    {
-      "place_id": "g_100028233",
-      "title": "Weinstube Borth",
-      "start": "2027-07-22",
-      "end": "2027-07-25",
-      "lat": 49.163638,
-      "lon": 9.4513938,
-      "distance_km": 4.2,
-      "address": "Unterheimbacherstraße 35, 74626 Bretzfeld",
-      "city": "Bretzfeld",
-      "phone": "07946 2139",
-      "website": "https://www.weingut-borth.de/",
-      "url": "https://www.besenstimme.de/de/besenstimme/wlan/detail/Gastro/g_100028233/weinstube-borth"
     }
   ]
 }
